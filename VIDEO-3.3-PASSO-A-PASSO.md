@@ -181,7 +181,7 @@ spec:
     spec:
       containers:
       - name: api
-        image: 777870534201.dkr.ecr.us-east-1.amazonaws.com/fiap-todo-api:latest
+        image: 261792605552.dkr.ecr.us-east-1.amazonaws.com/fiap-todo-api:latest
         ports:
         - containerPort: 3000
         env:
@@ -429,7 +429,7 @@ spec:
     spec:
       containers:
       - name: api
-        image: 777870534201.dkr.ecr.us-east-1.amazonaws.com/fiap-todo-api:latest
+        image: 261792605552.dkr.ecr.us-east-1.amazonaws.com/fiap-todo-api:latest
         ports:
         - containerPort: 3000
         env:
@@ -457,7 +457,7 @@ spec:
     spec:
       containers:
       - name: api
-        image: 777870534201.dkr.ecr.us-east-1.amazonaws.com/fiap-todo-api:latest
+        image: 261792605552.dkr.ecr.us-east-1.amazonaws.com/fiap-todo-api:latest
         ports:
         - containerPort: 3000
         env:
